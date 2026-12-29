@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Allow: /
+
+# Googlebot
+User-agent: Googlebot
+Allow: /
+
+# Host
+Host: https://www.oakridge-demoBrookhaven.org
+
+# Sitemaps
+Sitemap: https://www.oakridge-demoBrookhaven.org/sitemap.xml
